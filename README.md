@@ -52,15 +52,6 @@ I build the pipelines, automation, and dashboards behind a health-tech platform:
 | **investment-calculator** | EGP investment decision studio: Monte Carlo goal probability, goal-seeking, inflation-adjusted projections, shareable scenarios | [code](https://github.com/labib2002/investment-calculator) · [live](https://investment-calculator-three-khaki.vercel.app) |
 | **investor-egx** | Egyptian Exchange data pipeline: TradingView and Yahoo Finance into SQLite, with LLM-ready decision feeds | [code](https://github.com/labib2002/investor-egx) |
 
-## 📈 GitHub stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=labib2002&show_icons=true&hide_border=true&bg_color=0E1B1E&title_color=E8A13C&text_color=F2EDE4&icon_color=4FB0A5" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=labib2002&layout=donut&hide_border=true&bg_color=0E1B1E&title_color=E8A13C&text_color=F2EDE4" alt="Top languages" />
-
-</div>
-
 ---
 
 <div align="center">
