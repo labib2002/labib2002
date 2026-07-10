@@ -1,12 +1,47 @@
-# Hi, I'm Labib
+<div align="center">
 
-**Data & Automation Engineer** at a Cairo health-tech startup. I build the pipelines, automation, and dashboards behind a corporate wellness platform: 10,000+ wearable records ingested daily, a 63-endpoint operations API, and the live ops dashboard the team runs on.
+# Hi 👋, I'm Labib
 
-Python and SQL for the data work, Node.js and React when the product needs shipping, and side projects that make it all the way to production.
+### Data & Automation Engineer
 
-**Portfolio: [labib-abderrahman.vercel.app](https://labib-abderrahman.vercel.app)**, including a [live analytics dashboard](https://labib-abderrahman.vercel.app/lakehouse) built on the lakehouse project below.
+I build the pipelines, automation, and dashboards behind a health-tech platform:
+10,000+ wearable records a day, a 63-endpoint operations API, and the live ops dashboard the team runs on.
 
-## Featured
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-labib--abderrahman.vercel.app-E8A13C?style=for-the-badge&logo=vercel&logoColor=0E1B1E&labelColor=0E1B1E)](https://labib-abderrahman.vercel.app)
+[![Live Analytics](https://img.shields.io/badge/Live-Analytics_Dashboard-4FB0A5?style=for-the-badge&logo=googleanalytics&logoColor=white&labelColor=0E1B1E)](https://labib-abderrahman.vercel.app/lakehouse)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-abdulrahmanahmedlabib-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0E1B1E)](https://linkedin.com/in/abdulrahmanahmedlabib)
+[![Email](https://img.shields.io/badge/Email-arlabib1192002%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0E1B1E)](mailto:arlabib1192002@gmail.com)
+
+</div>
+
+## 🔭 What I do
+
+- 🛠️ Own the **wearables data engine** at a corporate wellness platform: Rook and Spike payloads in, clean daily metrics and activity points out, **1M+ records accumulated**
+- ⚙️ Ship **production automation**: client onboarding pipelines, bilingual Arabic and English notification engines, bulk data tooling
+- 📊 Deliver **Power BI dashboards** for up to 30 stakeholders
+- 🚀 Build side projects that make it to production: deal aggregators, research copilots, finance tools
+
+## 🧰 Languages and tools
+
+<div align="center">
+
+[![Skills](https://skillicons.dev/icons?i=py,ts,js,nodejs,express,fastapi,react,nextjs&theme=dark)](https://labib-abderrahman.vercel.app)
+
+[![Skills](https://skillicons.dev/icons?i=postgres,sqlite,supabase,docker,kafka,aws,githubactions,vercel&theme=dark)](https://labib-abderrahman.vercel.app)
+
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+
+</div>
+
+## 📌 Featured
 
 | Project | What it is | Links |
 |---|---|---|
@@ -17,13 +52,19 @@ Python and SQL for the data work, Node.js and React when the product needs shipp
 | **investment-calculator** | EGP investment decision studio: Monte Carlo goal probability, goal-seeking, inflation-adjusted projections, shareable scenarios | [code](https://github.com/labib2002/investment-calculator) · [live](https://investment-calculator-three-khaki.vercel.app) |
 | **investor-egx** | Egyptian Exchange data pipeline: TradingView and Yahoo Finance into SQLite, with LLM-ready decision feeds | [code](https://github.com/labib2002/investor-egx) |
 
-## Stack
+## 📈 GitHub stats
 
-**Data:** Python, SQL, dbt, Airflow, Kafka, PySpark, PostgreSQL, BigQuery
-**Product:** TypeScript, Node.js, Express, FastAPI, Next.js, React
-**Ops:** AWS (S3, CloudFront, EC2, RDS), Docker, GitHub Actions, Vercel
-**BI:** Power BI, Streamlit
+<div align="center">
 
-## Contact
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=labib2002&show_icons=true&hide_border=true&bg_color=0E1B1E&title_color=E8A13C&text_color=F2EDE4&icon_color=4FB0A5" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=labib2002&layout=donut&hide_border=true&bg_color=0E1B1E&title_color=E8A13C&text_color=F2EDE4" alt="Top languages" />
 
-[labib-abderrahman.vercel.app](https://labib-abderrahman.vercel.app) · [LinkedIn](https://linkedin.com/in/abdulrahmanahmedlabib) · arlabib1192002@gmail.com
+</div>
+
+---
+
+<div align="center">
+
+**[Portfolio](https://labib-abderrahman.vercel.app)** · **[LinkedIn](https://linkedin.com/in/abdulrahmanahmedlabib)** · **[Email](mailto:arlabib1192002@gmail.com)**
+
+</div>
